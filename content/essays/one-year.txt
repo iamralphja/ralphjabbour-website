@@ -1,6 +1,6 @@
 title: One Year
 subtitle: The book was finite. The decision wasn’t.
-date: 2026-22-22
+date: 2026-07-22
 
 There are decisions that feel large because they ask a lot of us in the moment.
 Then there are decisions whose true weight is hidden until years later, when we finally understand what we agreed to without knowing it.
