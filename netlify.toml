@@ -1,0 +1,11 @@
+# Tells Netlify to run the essay generator on every save, then publish the site.
+[build]
+  command = "node build.js"
+  publish = "."
+
+# If the old single-page version (essays.html) is still in the repo, send visitors to the new Essays page.
+[[redirects]]
+  from = "/essays.html"
+  to = "/essays/"
+  status = 301
+  force = true
